@@ -1,0 +1,19 @@
+// Some additions and changes to the defaults I prefer
+[
+  {
+    // Mimic the "execute line/selection" hotkey of the PowerShell extension for other files
+    "key": "f8",
+    "command": "workbench.action.terminal.runSelectedText",
+    "when": "editorTextFocus && editorLangId != 'powershell'"
+  },
+  {
+    // Go through tabs forwards in order instead of by history
+    "key": "ctrl+tab",
+    "command": "workbench.action.nextEditorInGroup"
+  },
+  {
+    // Go through tabs backwards in order instead of by history
+    "key": "ctrl+shift+tab",
+    "command": "workbench.action.previousEditorInGroup"
+  }
+]

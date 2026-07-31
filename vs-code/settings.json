@@ -1,0 +1,51 @@
+{
+  "workbench.startupEditor": "none",
+  "update.showReleaseNotes": false,
+  "workbench.editorAssociations": {
+    "*.drawio": "hediet.vscode-drawio",
+    "*.drawio.png": "hediet.vscode-drawio",
+    "*.drawio.svg": "hediet.vscode-drawio"
+  },
+  "explorer.compactFolders": false,
+  "workbench.iconTheme": "vscode-icons",
+  "git.autofetch": true,
+  "hediet.vscode-drawio.resizeImages": null,
+  "explorer.confirmDragAndDrop": false,
+  "vsicons.dontShowNewVersionMessage": true,
+  "gitlens.showWhatsNewAfterUpgrades": false,
+  "gitlens.keymap": "none",
+  "gitlens.advanced.messages": {
+    "suppressCommitHasNoPreviousCommitWarning": false,
+    "suppressCommitNotFoundWarning": false,
+    "suppressFileNotUnderSourceControlWarning": false,
+    "suppressGitVersionWarning": false,
+    "suppressLineUncommittedWarning": false,
+    "suppressNoRepositoryWarning": false
+  },
+  "problems.decorations.enabled": false,
+  "telemetry.telemetryLevel": "off",
+  "extensions.ignoreRecommendations": false,
+  "[markdown]": {
+    "editor.wordWrap": "on",
+    "editor.defaultFormatter": "yzhang.markdown-all-in-one"
+  },
+  "[plaintext]": {
+    "editor.wordWrap": "on"
+  },
+  "vsicons.projectDetection.autoReload": true,
+  "remote.SSH.showLoginTerminal": true,
+  "diffEditor.maxComputationTime": 0,
+  "terminal.integrated.persistentSessionReviveProcess": "never",
+  "files.trimTrailingWhitespace": true,
+  "hediet.vscode-drawio.theme": "atlas",
+  "workbench.colorTheme": "Dark+",
+  "diffEditor.ignoreTrimWhitespace": false,
+  "workbench.editor.empty.hint": "hidden",
+  "git.suggestSmartCommit": false,
+  "update.mode": "none",
+  "files.insertFinalNewline": true,
+  "terminal.integrated.initialHint": false,
+  "chat.disableAIFeatures": true,
+  "editor.largeFileOptimizations": false,
+  "editor.tabSize": 2
+}
