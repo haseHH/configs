@@ -1,0 +1,90 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "upgrade": {
+    "source": "cdn",
+    "interval": "48h",
+    "auto": true,
+    "notice": true
+  },
+  "patch_pwsh_bleed": true,
+  "palette": {
+    "white": "#FFFFFF",
+    "default-bg": "#256C9D",
+    "user-bg": "#0A703E",
+    "root-bg": "#BF231D",
+    "error-bg": "#F1184C"
+  },
+  "blocks": [
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "type": "session",
+          "template": " {{ .UserName }}@{{ .HostName }} ",
+          "foreground": "p:white",
+          "background": "p:user-bg",
+          "background_templates": [
+            "{{if .Root}}p:root-bg{{end}}"
+          ],
+          "style": "plain"
+        },
+        {
+          "type": "shell",
+          "style": "plain",
+          "template": " {{ .Name }}: ",
+          "foreground": "p:white",
+          "background": "p:default-bg"
+        },
+        {
+          "type": "path",
+          "options": {
+            "display_root": true,
+            "style": "full"
+          },
+          "template": "{{ .Path }} ",
+          "foreground": "p:white",
+          "background": "p:default-bg",
+          "style": "plain"
+        },
+        {
+          "type": "git",
+          "options": {
+            "branch_template": "{{ trunc 30 .Branch }}",
+            "branch_icon": "" // suppress branch icon to allow rendering with non-Nerdfonts
+          },
+          // Git info style taken from posh-git
+          // https://ohmyposh.dev/docs/segments/scm/git#posh-git
+          "template": "[{{ .HEAD }}{{ if .BranchStatus }} {{ .BranchStatus }}{{ end }}{{ if .Staging.Changed }} +{{ .Staging.Added }} ~{{ .Staging.Modified }} -{{ .Staging.Deleted }}{{ if gt .Staging.Unmerged 0 }} !{{ .Staging.Unmerged }}{{ end }}{{ end }}{{ if and .Staging.Changed .Working.Changed }} |{{ end }}{{ if .Working.Changed }} +{{ add .Working.Added .Working.Untracked }} ~{{ .Working.Modified }} -{{ .Working.Deleted }}{{ if gt .Working.Unmerged 0 }} !{{ .Working.Unmerged }}{{ end }}{{ end }}{{ if .Working.Changed }} !{{ else if .Staging.Changed }} ~{{ end }}] ",
+          "foreground": "p:white",
+          "background": "p:default-bg",
+          "style": "plain"
+        }
+      ]
+    },
+    {
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "background": "p:error-bg",
+          "options": {
+            "always_enabled": false
+          },
+          "style": "plain",
+          "template": " Error: {{ .Code }} ",
+          "type": "status"
+        },
+        {
+          "style": "plain",
+          "template": " {{ if .Root }}#{{ else }}${{ end }}",
+          "type": "text"
+        }
+      ],
+      "type": "prompt"
+    }
+  ],
+  "final_space": true,
+  "version": 4
+}
